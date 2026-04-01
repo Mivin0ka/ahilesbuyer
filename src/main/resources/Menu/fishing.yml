@@ -1,0 +1,240 @@
+####################################################################################################
+#
+# Все команды
+#
+# [MESSAGE] Отправить игроку текст
+#
+# [PLAYER] Выполнить команду от имени игрока
+#
+# [CONSOLE] Выполнять команду от имени консоли
+#
+# [ACTIONBAR] Отправить игроку текст в actionbar
+#
+# [SOUND] Произвести игроку звук
+#
+# [EFFECT] Дать игроку эффект
+#
+# [TITLE] Отправить игроку тайтл, чтобы отправить субтайтл используйте символ ";"
+# Например: [TITLE] First;Second
+#
+# [OPEN_MENU] Открыть игроку меню
+#
+# [AUTOBUY_ITEM_TOGGLE]
+#
+# [AUTOBUY_STATUS_TOGGLE]
+#
+# [ENABLE_ALL]
+#
+# [DISABLE_ALL]
+#
+# [SELL_ITEM] <amount>/all
+#
+# [SELL_ALL]
+#
+# [SELL_ZONE]
+#
+####################################################################################################
+#
+# Типы кликов
+#
+# left_click_commands
+# right_click_commands
+# shift_left_click_commands
+# shift_right_click_commands
+# click_commands
+# drop_commands
+#
+####################################################################################################
+#
+# Плейсхолдеры:
+#
+# %price%
+# %coefficient%
+# %score%
+# %seller_pay%
+# %price_with_coefficient%
+# %auto_sell_toggle_state%
+# %global_auto_sell_toggle_state%
+#
+####################################################################################################
+
+
+title: "&0Рыбалка"
+
+open_permission: none
+size: 54
+
+
+Items:
+
+
+  COD:
+    material: COD
+    slot: 18
+    lore:
+      - "  &6&n▌&r  &fИзначальная цена: &a$%price%"
+      - "  &6▌&r  &fТекущая цена: &6$%price_with_coefficient%"
+      - " "
+      - "  &6&n▌&r  &fНажмите, чтобы переключить"
+      - "  &6▌&r  &fавто-скупку этого предмета"
+      - "  &6▌&r  &7Статус: %auto_sell_toggle_state%"
+      - " "
+    click_commands:
+      - '[AUTOBUY_ITEM_TOGGLE]'
+
+  SALMON:
+    material: SALMON
+    slot: 19
+    lore:
+      - "  &6&n▌&r  &fИзначальная цена: &a$%price%"
+      - "  &6▌&r  &fТекущая цена: &6$%price_with_coefficient%"
+      - " "
+      - "  &6&n▌&r  &fНажмите, чтобы переключить"
+      - "  &6▌&r  &fавто-скупку этого предмета"
+      - "  &6▌&r  &7Статус: %auto_sell_toggle_state%"
+      - " "
+    click_commands:
+      - '[AUTOBUY_ITEM_TOGGLE]'
+
+  TROPICAL_FISH:
+    material: TROPICAL_FISH
+    slot: 20
+    lore:
+      - "  &6&n▌&r  &fИзначальная цена: &a$%price%"
+      - "  &6▌&r  &fТекущая цена: &6$%price_with_coefficient%"
+      - " "
+      - "  &6&n▌&r  &fНажмите, чтобы переключить"
+      - "  &6▌&r  &fавто-скупку этого предмета"
+      - "  &6▌&r  &7Статус: %auto_sell_toggle_state%"
+      - " "
+    click_commands:
+      - '[AUTOBUY_ITEM_TOGGLE]'
+
+  PUFFERFISH:
+    material: PUFFERFISH
+    slot: 21
+    lore:
+      - "  &6&n▌&r  &fИзначальная цена: &a$%price%"
+      - "  &6▌&r  &fТекущая цена: &6$%price_with_coefficient%"
+      - " "
+      - "  &6&n▌&r  &fНажмите, чтобы переключить"
+      - "  &6▌&r  &fавто-скупку этого предмета"
+      - "  &6▌&r  &7Статус: %auto_sell_toggle_state%"
+      - " "
+    click_commands:
+      - '[AUTOBUY_ITEM_TOGGLE]'
+
+  NAUTILUS_SHELL:
+    material: NAUTILUS_SHELL
+    slot: 22
+    lore:
+      - "  &6&n▌&r  &fИзначальная цена: &a$%price%"
+      - "  &6▌&r  &fТекущая цена: &6$%price_with_coefficient%"
+      - " "
+      - "  &6&n▌&r  &fНажмите, чтобы переключить"
+      - "  &6▌&r  &fавто-скупку этого предмета"
+      - "  &6▌&r  &7Статус: %auto_sell_toggle_state%"
+      - " "
+    click_commands:
+      - '[AUTOBUY_ITEM_TOGGLE]'
+
+  PRISMARINE_SHARD:
+    material: PRISMARINE_SHARD
+    slot: 23
+    lore:
+      - "  &6&n▌&r  &fИзначальная цена: &a$%price%"
+      - "  &6▌&r  &fТекущая цена: &6$%price_with_coefficient%"
+      - " "
+      - "  &6&n▌&r  &fНажмите, чтобы переключить"
+      - "  &6▌&r  &fавто-скупку этого предмета"
+      - "  &6▌&r  &7Статус: %auto_sell_toggle_state%"
+      - " "
+    click_commands:
+      - '[AUTOBUY_ITEM_TOGGLE]'
+
+  PRISMARINE_CRYSTALS:
+    material: PRISMARINE_CRYSTALS
+    slot: 24
+    lore:
+      - "  &6&n▌&r  &fИзначальная цена: &a$%price%"
+      - "  &6▌&r  &fТекущая цена: &6$%price_with_coefficient%"
+      - " "
+      - "  &6&n▌&r  &fНажмите, чтобы переключить"
+      - "  &6▌&r  &fавто-скупку этого предмета"
+      - "  &6▌&r  &7Статус: %auto_sell_toggle_state%"
+      - " "
+    click_commands:
+      - '[AUTOBUY_ITEM_TOGGLE]'
+
+  menuFarming:
+    material: WHEAT_SEEDS
+    slot: 2
+    display_name: "&6■ &fКатегория: &6Фермерство &6■"
+    click_commands:
+      - '[open_menu] farming'
+
+  menuMine:
+    material: NETHERITE_INGOT
+    slot: 3
+    display_name: "&6■ &fКатегория: &6Ресурсы из шахты &6■"
+    click_commands:
+      - '[open_menu] mine'
+
+  menuMobs:
+    material: COW_SPAWN_EGG
+    slot: 5
+    display_name: "&6■ &fКатегория: &6Ресурсы с мобов &6■"
+    click_commands:
+      - '[open_menu] mobs'
+
+  menuFishing:
+    material: FISHING_ROD
+    enchanted: true
+    slot: 6
+    display_name: "&6■ &fКатегория: &6Рыбалка &6■"
+    click_commands:
+      - '[open_menu] fishing'
+
+
+
+  autobuy:
+    material: SLIME_BALL
+    slot: 4
+    display_name: ' '
+    lore:
+      - "  &6&n▌&r  &fАвто-скупка"
+      - " "
+      - "  &6▌&r  &fНажмите, чтобы включить/выключить"
+      - "  &6▌&r  &fавтоматическую скупку всех предметов"
+      - " "
+      - "  &6▌&r  &7Текущий статус: %global_auto_sell_toggle_state%"
+      - " "
+    click_commands:
+      - '[AUTOBUY_STATUS_TOGGLE]'
+
+  disable:
+    material: GRAY_DYE
+    slot: 47
+    display_name: ' '
+    lore:
+      - "  &6&n▌&r  &cВыключить всё"
+      - " "
+      - "  &6▌&r  &fНажмите, чтобы выключить"
+      - "  &6▌&r  &fавто-скупку всех предметов"
+      - " "
+    click_commands:
+      - '[DISABLE_ALL]'
+
+  enable:
+    material: LIME_DYE
+    slot: 51
+    display_name: ' '
+    lore:
+      - "  &6&n▌&r  &aВключить всё"
+      - " "
+      - "  &6▌&r  &fНажмите, чтобы включить"
+      - "  &6▌&r  &fавто-скупку всех предметов"
+      - " "
+    click_commands:
+      - '[ENABLE_ALL]'
+

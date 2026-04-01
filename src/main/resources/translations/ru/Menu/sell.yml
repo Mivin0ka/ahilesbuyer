@@ -1,0 +1,142 @@
+# =============================================
+# AhilesBuyer - Sell Menu
+# Author: @astridhanson
+# Telegram: @ahilesgroup
+# =============================================
+
+title: '&8&lSell Items'
+size: 54
+open_permission: ''
+open_commands:
+  - sell
+
+Items:
+  filler:
+    material: GRAY_STAINED_GLASS_PANE
+    slot: 0-53
+    display_name: ' '
+    lore: []
+  
+  sell_zone_1:
+    material: CHEST
+    slot: 20
+    display_name: '&6&lSell Zone'
+    lore:
+      - '&7Place items here to sell'
+      - ''
+      - '&7You will get:'
+      - '&7- Money: &a$%price_with_coefficient%'
+      - '&7- Score: &a%score%'
+    enchanted: true
+    click_commands:
+      - '[sell_zone]'
+  
+  sell_zone_2:
+    material: CHEST
+    slot: 21
+    display_name: '&6&lSell Zone'
+    lore:
+      - '&7Place items here to sell'
+      - ''
+      - '&7You will get:'
+      - '&7- Money: &a$%price_with_coefficient%'
+      - '&7- Score: &a%score%'
+    enchanted: true
+    click_commands:
+      - '[sell_zone]'
+  
+  sell_zone_3:
+    material: CHEST
+    slot: 22
+    display_name: '&6&lSell Zone'
+    lore:
+      - '&7Place items here to sell'
+      - ''
+      - '&7You will get:'
+      - '&7- Money: &a$%price_with_coefficient%'
+      - '&7- Score: &a%score%'
+    enchanted: true
+    click_commands:
+      - '[sell_zone]'
+  
+  sell_zone_4:
+    material: CHEST
+    slot: 23
+    display_name: '&6&lSell Zone'
+    lore:
+      - '&7Place items here to sell'
+      - ''
+      - '&7You will get:'
+      - '&7- Money: &a$%price_with_coefficient%'
+      - '&7- Score: &a%score%'
+    enchanted: true
+    click_commands:
+      - '[sell_zone]'
+  
+  sell_zone_5:
+    material: CHEST
+    slot: 24
+    display_name: '&6&lSell Zone'
+    lore:
+      - '&7Place items here to sell'
+      - ''
+      - '&7You will get:'
+      - '&7- Money: &a$%price_with_coefficient%'
+      - '&7- Score: &a%score%'
+    enchanted: true
+    click_commands:
+      - '[sell_zone]'
+  
+  sell_all:
+    material: GOLD_BLOCK
+    slot: 38
+    display_name: '&6&lSell All Items'
+    lore:
+      - '&7Click to sell all items'
+      - '&7in the sell zones'
+      - ''
+      - '&7Total: &a$%sell_pay%'
+    enchanted: true
+    left_click_commands:
+      - '[SELL_ALL]'
+  
+  auto_buy_status:
+    material: HOPPER
+    slot: 40
+    display_name: '&e&lAuto Buy Toggle'
+    lore:
+      - '&7Click to toggle auto-buy'
+      - ''
+      - '&7Status: %global_auto_sell_toggle_state%'
+    enchanted: false
+    left_click_commands:
+      - '[AUTOBUY_STATUS_TOGGLE]'
+  
+  back:
+    material: ARROW
+    slot: 47
+    display_name: '&c&lBack'
+    lore:
+      - '&7Click to go back'
+    left_click_commands:
+      - '[OPEN_MENU] main'
+  
+  close:
+    material: BARRIER
+    slot: 49
+    display_name: '&c&lClose'
+    lore:
+      - '&7Click to close menu'
+    left_click_commands:
+      - '[CLOSE]'
+  
+  info:
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGViNDU1M2Y3MTczNGY0MzQyZDA1YjBlYzZhM2E4MzczNjI1NzM1NjAyM2Q2NmQyN2ExMjc2NDllZTQxZjkifX19
+    slot: 52
+    display_name: '&6&lInfo'
+    lore:
+      - '&7Your coefficient: &a%coefficient%x'
+      - '&7Your score: &a%score%'
+      - ''
+      - '&7Items in zones: &a%price%'
+    click_commands: []

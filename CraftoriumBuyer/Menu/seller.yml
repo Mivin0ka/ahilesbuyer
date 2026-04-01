@@ -1,0 +1,145 @@
+####################################################################################################
+#
+# Все команды
+#
+# [MESSAGE] Отправить игроку текст
+#
+# [PLAYER] Выполнить команду от имени игрока
+#
+# [CONSOLE] Выполнять команду от имени консоли
+#
+# [ACTIONBAR] Отправить игроку текст в actionbar
+#
+# [SOUND] Произвести игроку звук
+#
+# [EFFECT] Дать игроку эффект
+#
+# [TITLE] Отправить игроку тайтл, чтобы отправить субтайтл используйте символ ";"
+# Например: [TITLE] First;Second
+#
+# [OPEN_MENU] Открыть игроку меню
+#
+# [AUTOBUY_ITEM_TOGGLE]
+#
+# [AUTOBUY_STATUS_TOGGLE]
+#
+# [ENABLE_ALL]
+#
+# [DISABLE_ALL]
+#
+# [SELL_ITEM] <amount>/all
+#
+# [SELL_ALL]
+#
+# [SELL_ZONE]
+#
+####################################################################################################
+#
+# Типы кликов
+#
+# left_click_commands
+# right_click_commands
+# shift_left_click_commands
+# shift_right_click_commands
+# click_commands
+# drop_commands
+#
+####################################################################################################
+#
+# Плейсхолдеры:
+#
+# %price%
+# %coefficient%
+# %score%
+# %seller_pay%
+# %price_with_coefficient%
+# %auto_sell_toggle_state%
+# %global_auto_sell_toggle_state%
+#
+####################################################################################################
+
+
+
+title: Скупщик
+open_commands:
+  - 'seller'
+  - 'buyer'
+open_permission: none
+size: 54
+Items:
+  zone:
+    material: STONE
+    slot: 
+    - 0-44
+    display_name: ' '
+    click_commands:
+      - '[sell_zone]'
+  background_gray:
+    material: BLACK_STAINED_GLASS_PANE
+    slot:
+      - 47
+      - 48
+      - 50
+      - 51
+      - 52
+    display_name: ' '
+
+  sell:
+    material: LIME_DYE
+    slot: 53
+    display_name: ' '
+    lore:
+      - "  &6&n▌&r  &fНажмите, чтобы сдать все предметы"
+      - "  &6&n▌&r  &fи получить на баланс &e%sell_pay% &fмонеток"
+      - "  &6▌&r  &fи еще дополнительно &a%math_{formatter_text_replace_,_._%sell_pay%}/75% &fочков"
+      - " "
+    click_commands:
+      - '[console] mycmd-playerdata add %player% seller %math_{formatter_text_replace_,_._%sell_pay%}/75%'
+      - '[sell_all]'
+  category:
+    material: NETHER_STAR
+    slot: 46
+    display_name: ' '
+    lore:
+      - "  &6▌&r  &fНажмите, чтобы перейти в меню авто-скупщика"
+      - " "
+    click_commands:
+      - '[open_menu] mine'
+
+  seller_shop:
+    material: LODESTONE
+    slot: 49
+    display_name: " &6&lМагазин скупщика "
+    lore:
+      - "  &6&n▌&r  &fОткройте магазин скупщика"
+      - "  &6▌&r  &fдля обмена очков на предметы"
+      - " "
+    click_commands:
+      - '[console] mycmd-playerdata add %player% seller 0'
+      - '[console] dm open seller_shop %player%'
+  infoo:
+    material: WRITABLE_BOOK
+    slot: 45
+    display_name: "&6&l● &fТекущий множитель &ex%coefficient% "
+    lore:
+      - "  &6▌&r "
+      - "  &6▌&r &fВ этом меню Вы можете обменивать"
+      - "  &6▌&r &fпредметы на монеты. Более ценные"
+      - "  &6▌&r &fресурсы стоят больше Монет"
+      - "  &6▌&r &fи быстрее повышают &bобщий коэффициент&f,"
+      - "  &6▌&r &fчем предметы, которые легко добыть."
+      - "  &6▌&r &fНекоторые ресурсы обменять на"
+      - "  &6▌&r &fМонеты невозможно"
+      - "  &6▌&r &f"
+      - "  &6▌&r &fВ основном можно сдавать след. предметы:"
+      - "  &6▌&r &f&bлут с мобов, ценные ресурсы с шахты,"
+      - "  &6▌&r &f&bрастения и древесину. &fЧем больше и"
+      - "  &6▌&r &fценнее предметов вы сдаете, тем выше"
+      - "  &6▌&r &fстановится ваш множитель монет"
+      - "  &6▌&r &f"
+      - " "
+    click_commands:
+
+
+
+

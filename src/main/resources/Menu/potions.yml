@@ -1,0 +1,152 @@
+title: "&0Зелья"
+open_permission: none
+size: 54
+
+Items:
+  background:
+    material: BLACK_STAINED_GLASS_PANE
+    slot:
+      - 0-1
+      - 7-17
+      - 36-44
+      - 46-48
+      - 50-52
+    display_name: ' '
+
+  menuMine:
+    material: NETHERITE_INGOT
+
+    slot: 2
+    display_name: "&6■ &fКатегория: &6Ресурсы из шахты &6■"
+    click_commands:
+      - '[open_menu] mine'
+  menuMobs:
+    material: BONE
+    slot: 3
+    display_name: "&6■ &fКатегория: &6Ресурсы с мобов &6■"
+    click_commands:
+      - '[open_menu] mobs'
+
+  menuWood:
+    material: OAK_LOG
+    slot: 4
+    display_name: "&6■ &fКатегория: &6Дерево &6■"
+    click_commands:
+      - '[open_menu] wood'
+  menuPotions:
+    material: POTION
+    enchanted: true
+    slot: 5
+    display_name: "&6■ &fКатегория: &6Зелья &6■"
+    click_commands:
+      - '[open_menu] potions'
+  menuFarming:
+    material: WHEAT
+    slot: 6
+    display_name: "&6■ &fКатегория: &6Фермерство &6■"
+    click_commands:
+      - '[open_menu] farming'
+
+  autobuy:
+    material: SNOWBALL
+    slot: 49
+    display_name: ' '
+    lore:
+      - "  &6&n▌&r  &fАвто-скупка"
+      - " "
+      - "  &6▌&r  &fНажмите, чтобы включить/выключить"
+      - "  &6▌&r  &fавтоматическую скупку всех предметов"
+      - " "
+      - "  &6▌&r  &7Текущий статус: %global_auto_sell_toggle_state%"
+      - " "
+    click_commands:
+      - '[AUTOBUY_STATUS_TOGGLE]'
+
+  disable:
+    material: GRAY_DYE
+    slot: 45
+    display_name: ' '
+    lore:
+      - "  &6&n▌&r  &cВыключить всё"
+      - " "
+      - "  &6▌&r  &fНажмите, чтобы выключить"
+      - "  &6▌&r  &fавто-скупку всех предметов"
+      - " "
+    click_commands:
+      - '[DISABLE_ALL]'
+
+  enable:
+    material: SLIME_BALL
+    slot: 53
+    display_name: ' '
+    lore:
+      - "  &6&n▌&r  &aВключить всё"
+      - " "
+      - "  &6▌&r  &fНажмите, чтобы включить"
+      - "  &6▌&r  &fавто-скупку всех предметов"
+      - " "
+    click_commands:
+      - '[ENABLE_ALL]'
+
+  FIRE_RESISTANCE:
+    material: "POTION:FIRE_RESISTANCE:1"
+    slot: 18
+    display_name: "&6Огнестойкость"
+    lore: &potionLore
+      - "  &6&n▌&r  &fИзначальная цена: &a$%price%"
+      - "  &6▌&r  &fТекущая цена: &6$%price_with_coefficient%"
+      - " "
+      - "  &6&n▌&r  &fНажмите, чтобы переключить"
+      - "  &6▌&r  &fавто-скупку этого зелья"
+      - "  &6▌&r  &7Статус: %auto_sell_toggle_state%"
+      - " "
+    click_commands:
+      - "[AUTOBUY_ITEM_TOGGLE]"
+
+  STRENGTH_2:
+    material: "POTION:STRENGTH:2"
+    slot: 19
+    display_name: "&6Сила II"
+    lore: *potionLore
+    click_commands:
+      - "[AUTOBUY_ITEM_TOGGLE]"
+
+  SPEED_2:
+    material: "POTION:SPEED:2"
+    slot: 20
+    display_name: "&6Скорость II"
+    lore: *potionLore
+    click_commands:
+      - "[AUTOBUY_ITEM_TOGGLE]"
+
+  REGEN_2:
+    material: "POTION:REGEN:2"
+    slot: 21
+    display_name: "&6Регенерация II"
+    lore: *potionLore
+    click_commands:
+      - "[AUTOBUY_ITEM_TOGGLE]"
+
+  INVISIBILITY:
+    material: "POTION:INVISIBILITY:1"
+    slot: 22
+    display_name: "&6Невидимость"
+    lore: *potionLore
+    click_commands:
+      - "[AUTOBUY_ITEM_TOGGLE]"
+
+  SLOW_FALLING:
+    material: "POTION:SLOW_FALLING:1"
+    slot: 23
+    display_name: "&6Плавное падение"
+    lore: *potionLore
+    click_commands:
+      - "[AUTOBUY_ITEM_TOGGLE]"
+
+  JUMP_2:
+    material: "POTION:JUMP:2"
+    slot: 24
+    display_name: "&6Прыгучесть II"
+    lore: *potionLore
+    click_commands:
+      - "[AUTOBUY_ITEM_TOGGLE]"

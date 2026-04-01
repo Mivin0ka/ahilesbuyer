@@ -1,0 +1,21 @@
+name: AhilesBuyer
+version: 1.0.0
+main: se.astridhanson.ahilesbuyer.Main
+api-version: '1.16'
+author: '@astridhanson'
+website: https://t.me/ahilesgroup
+
+commands:
+  ahilesbuyer:
+    aliases: [abuyer, ab]
+    description: Main command for AhilesBuyer plugin
+    permission: ahilesbuyer.admin
+    usage: /ahilesbuyer [reload|open|score]
+
+permissions:
+  ahilesbuyer.admin:
+    description: Allows access to all AhilesBuyer commands
+    default: op
+  ahilesbuyer.use:
+    description: Allows using the buyer menu
+    default: true

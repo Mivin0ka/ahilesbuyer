@@ -1,0 +1,245 @@
+####################################################################################################
+#
+# Все команды
+#
+# [MESSAGE] Отправить игроку текст
+#
+# [PLAYER] Выполнить команду от имени игрока
+#
+# [CONSOLE] Выполнять команду от имени консоли
+#
+# [ACTIONBAR] Отправить игроку текст в actionbar
+#
+# [SOUND] Произвести игроку звук
+#
+# [EFFECT] Дать игроку эффект
+#
+# [TITLE] Отправить игроку тайтл, чтобы отправить субтайтл используйте символ ";"
+# Например: [TITLE] First;Second
+#
+# [OPEN_MENU] Открыть игроку меню
+#
+# [AUTOBUY_ITEM_TOGGLE]
+#
+# [AUTOBUY_STATUS_TOGGLE]
+#
+# [ENABLE_ALL]
+#
+# [DISABLE_ALL]
+#
+# [SELL_ITEM] <amount>/all
+#
+# [SELL_ALL]
+#
+# [SELL_ZONE]
+#
+####################################################################################################
+#
+# Типы кликов
+#
+# left_click_commands
+# right_click_commands
+# shift_left_click_commands
+# shift_right_click_commands
+# click_commands
+# drop_commands
+#
+####################################################################################################
+#
+# Плейсхолдеры:
+#
+# %price%
+# %coefficient%
+# %score%
+# %seller_pay%
+# %price_with_coefficient%
+# %auto_sell_toggle_state%
+# %global_auto_sell_toggle_state%
+#
+####################################################################################################
+
+
+title: "&0Ресурсы с шахты"
+
+open_permission: none
+size: 54
+
+
+Items:
+  background:
+    material: BLACK_STAINED_GLASS_PANE
+    slot:
+      - 0-1
+      - 7-17
+      - 36-44
+      - 46-48
+      - 50-52
+    display_name: ' '
+
+  menuMine:
+    material: NETHERITE_INGOT
+    enchanted: true
+    slot: 2
+    display_name: "&6■ &fКатегория: &6Ресурсы из шахты &6■"
+    click_commands:
+      - '[open_menu] mine'
+  menuMobs:
+    material: BONE
+    slot: 3
+    display_name: "&6■ &fКатегория: &6Ресурсы с мобов &6■"
+    click_commands:
+      - '[open_menu] mobs'
+
+  menuWood:
+    material: OAK_LOG
+    slot: 4
+    display_name: "&6■ &fКатегория: &6Дерево &6■"
+    click_commands:
+      - '[open_menu] wood'
+  menuPotions:
+    material: POTION
+    slot: 5
+    display_name: "&6■ &fКатегория: &6Зелья &6■"
+    click_commands:
+      - '[open_menu] potions'
+  menuFarming:
+    material: WHEAT
+    slot: 6
+    display_name: "&6■ &fКатегория: &6Фермерство &6■"
+    click_commands:
+      - '[open_menu] farming'
+
+  autobuy:
+    material: SNOWBALL
+    slot: 49
+    display_name: ' '
+    lore:
+      - "  &6&n▌&r  &fАвто-скупка"
+      - " "
+      - "  &6▌&r  &fНажмите, чтобы включить/выключить"
+      - "  &6▌&r  &fавтоматическую скупку всех предметов"
+      - " "
+      - "  &6▌&r  &7Текущий статус: %global_auto_sell_toggle_state%"
+      - " "
+    click_commands:
+      - '[AUTOBUY_STATUS_TOGGLE]'
+
+  disable:
+    material: GRAY_DYE
+    slot: 45
+    display_name: ' '
+    lore:
+      - "  &6&n▌&r  &cВыключить всё"
+      - " "
+      - "  &6▌&r  &fНажмите, чтобы выключить"
+      - "  &6▌&r  &fавто-скупку всех предметов"
+      - " "
+    click_commands:
+      - '[DISABLE_ALL]'
+
+  enable:
+    material: SLIME_BALL
+    slot: 53
+    display_name: ' '
+    lore:
+      - "  &6&n▌&r  &aВключить всё"
+      - " "
+      - "  &6▌&r  &fНажмите, чтобы включить"
+      - "  &6▌&r  &fавто-скупку всех предметов"
+      - " "
+    click_commands:
+      - '[ENABLE_ALL]'
+
+
+
+  END_STONE:
+    material: END_STONE
+    slot: 18
+    lore: &itemLore
+      - "  &6&n▌&r  &fИзначальная цена: &a$%price%"
+      - "  &6▌&r  &fТекущая цена: &6$%price_with_coefficient%"
+      - " "
+      - "  &6&n▌&r  &fНажмите, чтобы переключить"
+      - "  &6▌&r  &fавто-скупку этого предмета"
+      - "  &6▌&r  &7Статус: %auto_sell_toggle_state%"
+      - " "
+    click_commands: &toggle
+      - '[AUTOBUY_ITEM_TOGGLE]'
+
+  COAL:
+    material: COAL
+    slot: 19
+    lore: *itemLore
+    click_commands: *toggle
+
+  LAPIS_LAZULI:
+    material: LAPIS_LAZULI
+    slot: 20
+    lore: *itemLore
+    click_commands: *toggle
+
+  REDSTONE:
+    material: REDSTONE
+    slot: 21
+    lore: *itemLore
+    click_commands: *toggle
+
+  QUARTZ:
+    material: QUARTZ
+    slot: 22
+    lore: *itemLore
+    click_commands: *toggle
+
+  OBSIDIAN:
+    material: OBSIDIAN
+    slot: 23
+    lore: *itemLore
+    click_commands: *toggle
+
+  IRON_INGOT:
+    material: IRON_INGOT
+    slot: 24
+    lore: *itemLore
+    click_commands: *toggle
+
+  GOLD_INGOT:
+    material: GOLD_INGOT
+    slot: 25
+    lore: *itemLore
+    click_commands: *toggle
+
+  DIAMOND:
+    material: DIAMOND
+    slot: 26
+    lore: *itemLore
+    click_commands: *toggle
+
+  EMERALD:
+    material: EMERALD
+    slot: 27
+    lore: *itemLore
+    click_commands: *toggle
+
+  ANCIENT_DEBRIS:
+    material: ANCIENT_DEBRIS
+    slot: 28
+    lore: *itemLore
+    click_commands: *toggle
+
+  NETHERITE_SCRAP:
+    material: NETHERITE_SCRAP
+    slot: 29
+    lore: *itemLore
+    click_commands: *toggle
+
+  NETHERITE_INGOT:
+    material: NETHERITE_INGOT
+    slot: 30
+    lore: *itemLore
+    click_commands: *toggle
+
+
+
+
+
+

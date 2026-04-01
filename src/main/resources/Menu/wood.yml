@@ -1,0 +1,206 @@
+####################################################################################################
+#
+# Меню: Древесина
+#
+####################################################################################################
+
+title: "&0Древесина"
+open_permission: none
+size: 54
+
+Items:
+  background:
+    material: BLACK_STAINED_GLASS_PANE
+    slot:
+      - 0-1
+      - 7-17
+      - 36-44
+      - 46-48
+      - 50-52
+    display_name: ' '
+
+  menuMine:
+    material: NETHERITE_INGOT
+    slot: 2
+    display_name: "&6■ &fКатегория: &6Ресурсы из шахты &6■"
+    click_commands:
+      - '[open_menu] mine'
+  menuMobs:
+    material: BONE
+    slot: 3
+    display_name: "&6■ &fКатегория: &6Ресурсы с мобов &6■"
+    click_commands:
+      - '[open_menu] mobs'
+
+  menuWood:
+    material: OAK_LOG
+    slot: 4
+    enchanted: true
+    display_name: "&6■ &fКатегория: &6Дерево &6■"
+    click_commands:
+      - '[open_menu] wood'
+  menuPotions:
+    material: POTION
+    slot: 5
+    display_name: "&6■ &fКатегория: &6Зелья &6■"
+    click_commands:
+      - '[open_menu] potions'
+  menuFarming:
+    material: WHEAT
+    slot: 6
+    display_name: "&6■ &fКатегория: &6Фермерство &6■"
+    click_commands:
+      - '[open_menu] farming'
+
+  autobuy:
+    material: SNOWBALL
+    slot: 49
+    display_name: ' '
+    lore:
+      - "  &6&n▌&r  &fАвто-скупка"
+      - " "
+      - "  &6▌&r  &fНажмите, чтобы включить/выключить"
+      - "  &6▌&r  &fавтоматическую скупку всех предметов"
+      - " "
+      - "  &6▌&r  &7Текущий статус: %global_auto_sell_toggle_state%"
+      - " "
+    click_commands:
+      - '[AUTOBUY_STATUS_TOGGLE]'
+
+  disable:
+    material: GRAY_DYE
+    slot: 45
+    display_name: ' '
+    lore:
+      - "  &6&n▌&r  &cВыключить всё"
+      - " "
+      - "  &6▌&r  &fНажмите, чтобы выключить"
+      - "  &6▌&r  &fавто-скупку всех предметов"
+      - " "
+    click_commands:
+      - '[DISABLE_ALL]'
+
+  enable:
+    material: SLIME_BALL
+    slot: 53
+    display_name: ' '
+    lore:
+      - "  &6&n▌&r  &aВключить всё"
+      - " "
+      - "  &6▌&r  &fНажмите, чтобы включить"
+      - "  &6▌&r  &fавто-скупку всех предметов"
+      - " "
+    click_commands:
+      - '[ENABLE_ALL]'
+
+  SPRUCE_LOG:
+    material: SPRUCE_LOG
+    slot: 18
+    lore:
+      - "  &6&n▌&r  &fИзначальная цена: &a$%price%"
+      - "  &6▌&r  &fТекущая цена: &6$%price_with_coefficient%"
+      - " "
+      - "  &6&n▌&r  &fНажмите, чтобы переключить"
+      - "  &6▌&r  &fавто-скупку этого предмета"
+      - "  &6▌&r  &7Статус: %auto_sell_toggle_state%"
+      - " "
+    click_commands:
+      - '[AUTOBUY_ITEM_TOGGLE]'
+
+  DARK_OAK_LOG:
+    material: DARK_OAK_LOG
+    slot: 19
+    lore:
+      - "  &6&n▌&r  &fИзначальная цена: &a$%price%"
+      - "  &6▌&r  &fТекущая цена: &6$%price_with_coefficient%"
+      - " "
+      - "  &6&n▌&r  &fНажмите, чтобы переключить"
+      - "  &6▌&r  &fавто-скупку этого предмета"
+      - "  &6▌&r  &7Статус: %auto_sell_toggle_state%"
+      - " "
+    click_commands:
+      - '[AUTOBUY_ITEM_TOGGLE]'
+
+  OAK_LOG:
+    material: OAK_LOG
+    slot: 20
+    lore:
+      - "  &6&n▌&r  &fИзначальная цена: &a$%price%"
+      - "  &6▌&r  &fТекущая цена: &6$%price_with_coefficient%"
+      - " "
+      - "  &6&n▌&r  &fНажмите, чтобы переключить"
+      - "  &6▌&r  &fавто-скупку этого предмета"
+      - "  &6▌&r  &7Статус: %auto_sell_toggle_state%"
+      - " "
+    click_commands:
+      - '[AUTOBUY_ITEM_TOGGLE]'
+
+  BIRCH_LOG:
+    material: BIRCH_LOG
+    slot: 21
+    lore:
+      - "  &6&n▌&r  &fИзначальная цена: &a$%price%"
+      - "  &6▌&r  &fТекущая цена: &6$%price_with_coefficient%"
+      - " "
+      - "  &6&n▌&r  &fНажмите, чтобы переключить"
+      - "  &6▌&r  &fавто-скупку этого предмета"
+      - "  &6▌&r  &7Статус: %auto_sell_toggle_state%"
+      - " "
+    click_commands:
+      - '[AUTOBUY_ITEM_TOGGLE]'
+
+  ACACIA_LOG:
+    material: ACACIA_LOG
+    slot: 22
+    lore:
+      - "  &6&n▌&r  &fИзначальная цена: &a$%price%"
+      - "  &6▌&r  &fТекущая цена: &6$%price_with_coefficient%"
+      - " "
+      - "  &6&n▌&r  &fНажмите, чтобы переключить"
+      - "  &6▌&r  &fавто-скупку этого предмета"
+      - "  &6▌&r  &7Статус: %auto_sell_toggle_state%"
+      - " "
+    click_commands:
+      - '[AUTOBUY_ITEM_TOGGLE]'
+
+  CRIMSON_STEM:
+    material: CRIMSON_STEM
+    slot: 23
+    lore:
+      - "  &6&n▌&r  &fИзначальная цена: &a$%price%"
+      - "  &6▌&r  &fТекущая цена: &6$%price_with_coefficient%"
+      - " "
+      - "  &6&n▌&r  &fНажмите, чтобы переключить"
+      - "  &6▌&r  &fавто-скупку этого предмета"
+      - "  &6▌&r  &7Статус: %auto_sell_toggle_state%"
+      - " "
+    click_commands:
+      - '[AUTOBUY_ITEM_TOGGLE]'
+
+  WARPED_STEM:
+    material: WARPED_STEM
+    slot: 24
+    lore:
+      - "  &6&n▌&r  &fИзначальная цена: &a$%price%"
+      - "  &6▌&r  &fТекущая цена: &6$%price_with_coefficient%"
+      - " "
+      - "  &6&n▌&r  &fНажмите, чтобы переключить"
+      - "  &6▌&r  &fавто-скупку этого предмета"
+      - "  &6▌&r  &7Статус: %auto_sell_toggle_state%"
+      - " "
+    click_commands:
+      - '[AUTOBUY_ITEM_TOGGLE]'
+
+  JUNGLE_LOG:
+    material: JUNGLE_LOG
+    slot: 25
+    lore:
+      - "  &6&n▌&r  &fИзначальная цена: &a$%price%"
+      - "  &6▌&r  &fТекущая цена: &6$%price_with_coefficient%"
+      - " "
+      - "  &6&n▌&r  &fНажмите, чтобы переключить"
+      - "  &6▌&r  &fавто-скупку этого предмета"
+      - "  &6▌&r  &7Статус: %auto_sell_toggle_state%"
+      - " "
+    click_commands:
+      - '[AUTOBUY_ITEM_TOGGLE]'

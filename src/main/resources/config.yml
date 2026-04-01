@@ -1,0 +1,78 @@
+# =============================================
+# AhilesBuyer - Configuration File
+# Author: @astridhanson
+# Telegram: @ahilesgroup
+# =============================================
+
+# MySQL Database Settings
+mysql:
+  enabled: false
+  host: localhost
+  port: 3306
+  database: ahilesbuyer
+  username: root
+  password: ''
+
+# Debug mode
+debug: false
+
+# Price items file path
+priceItem:
+  path: priceItem.yml
+
+# Menu configurations
+menu:
+  seller:
+    path: Menu/seller.yml
+  mobs:
+    path: Menu/mobs.yml
+  mine:
+    path: Menu/mine.yml
+  farming:
+    path: Menu/farming.yml
+  fishing:
+    path: Menu/fishing.yml
+  wood:
+    path: Menu/wood.yml
+  potions:
+    path: Menu/potions.yml
+
+# Auto-buy settings
+autobuy:
+  delay: 60
+  actions:
+    - '[MESSAGE] &8&l> &fАвтоматически продано предметов на сумму &a&l%sell_pay%&f.'
+  disabled-worlds:
+    - world_nether
+    - world_the_end
+  status:
+    enable: '&aВключено'
+    disable: '&cВыключено'
+
+# Score to multiplier ratio
+score-to-multiplier-ratio:
+  scores: 100
+  coefficient: 0.01
+
+# Maximum legal coefficient
+max-legal-coefficient: 3
+
+# Default coefficient
+default-coefficient: 1
+
+# Boosters settings
+boosters_except_legal_coefficient: false
+
+# Booster permissions
+booster:
+  vip:
+    permission: ahilesbuyer.booster.vip
+    external-coefficient: 0.5
+  mvp:
+    permission: ahilesbuyer.booster.mvp
+    external-coefficient: 1.0
+
+# Messages
+messages:
+  sell: '&8&l> &fВы успешно продали предметов на сумму &a&l%sell_pay%&f.'
+  noItems: '&cУ вас нет предметов для продажи'

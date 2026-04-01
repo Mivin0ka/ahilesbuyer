@@ -1,0 +1,213 @@
+# Обычная стоимость предметов (за 1 штуку)
+#
+# Важно:
+# - ключи = Bukkit Material (1.16+)
+# - add-scores оставил умеренным (используется вашим скорингом/коэффициентом)
+#
+
+# 1) Ресурсы шахты
+END_STONE:
+  price: 4
+  add-scores: 50
+COAL:
+  price: 5
+  add-scores: 50
+LAPIS_LAZULI:
+  price: 6
+  add-scores: 50
+REDSTONE:
+  price: 6
+  add-scores: 50
+QUARTZ:
+  price: 30
+  add-scores: 50
+OBSIDIAN:
+  price: 50
+  add-scores: 60
+IRON_INGOT:
+  price: 60
+  add-scores: 60
+GOLD_INGOT:
+  price: 80
+  add-scores: 60
+DIAMOND:
+  price: 200
+  add-scores: 80
+EMERALD:
+  price: 1500
+  add-scores: 150
+ANCIENT_DEBRIS:
+  price: 2500
+  add-scores: 200
+NETHERITE_SCRAP:
+  price: 2600
+  add-scores: 200
+NETHERITE_INGOT:
+  price: 10500
+  add-scores: 500
+
+# 2) Ресурсы с мобов
+ROTTEN_FLESH:
+  price: 2
+  add-scores: 50
+ARROW:
+  price: 2
+  add-scores: 50
+STRING:
+  price: 3
+  add-scores: 50
+SPIDER_EYE:
+  price: 4
+  add-scores: 50
+BONE:
+  price: 5
+  add-scores: 50
+BLAZE_ROD:
+  price: 20
+  add-scores: 60
+SLIME_BALL:
+  price: 30
+  add-scores: 60
+MAGMA_CREAM:
+  price: 40
+  add-scores: 60
+COOKED_MUTTON:
+  price: 40
+  add-scores: 60
+COOKED_PORKCHOP:
+  price: 40
+  add-scores: 60
+WHITE_WOOL:
+  price: 60
+  add-scores: 60
+ENDER_PEARL:
+  price: 60
+  add-scores: 60
+GLOWSTONE_DUST:
+  price: 75
+  add-scores: 60
+LEATHER:
+  price: 80
+  add-scores: 60
+GUNPOWDER:
+  price: 100
+  add-scores: 70
+FERMENTED_SPIDER_EYE:
+  price: 300
+  add-scores: 80
+GHAST_TEAR:
+  price: 325
+  add-scores: 80
+WITHER_SKELETON_SKULL:
+  price: 1000
+  add-scores: 120
+
+# 3) Древесина
+SPRUCE_LOG:
+  price: 30
+  add-scores: 50
+DARK_OAK_LOG:
+  price: 30
+  add-scores: 50
+OAK_LOG:
+  price: 50
+  add-scores: 50
+BIRCH_LOG:
+  price: 50
+  add-scores: 50
+ACACIA_LOG:
+  price: 50
+  add-scores: 50
+CRIMSON_STEM:
+  price: 60
+  add-scores: 50
+WARPED_STEM:
+  price: 60
+  add-scores: 50
+JUNGLE_LOG:
+  price: 100
+  add-scores: 60
+
+# 5) Культуры
+NETHER_WART:
+  price: 3
+  add-scores: 50
+SWEET_BERRIES:
+  price: 4
+  add-scores: 50
+CARROT:
+  price: 5
+  add-scores: 50
+POTATO:
+  price: 6
+  add-scores: 50
+MELON_SLICE:
+  price: 12
+  add-scores: 50
+COCOA_BEANS:
+  price: 15
+  add-scores: 50
+BAMBOO:
+  price: 16
+  add-scores: 50
+CHORUS_FRUIT:
+  price: 20
+  add-scores: 50
+KELP:
+  price: 40
+  add-scores: 50
+WHEAT:
+  price: 90
+  add-scores: 50
+BEETROOT:
+  price: 90
+  add-scores: 50
+MELON:
+  price: 100
+  add-scores: 50
+PUMPKIN:
+  price: 100
+  add-scores: 50
+SUGAR_CANE:
+  price: 110
+  add-scores: 50
+CACTUS:
+  price: 125
+  add-scores: 50
+
+POTIONS:
+  FIRE_RESISTANCE:
+    type: FIRE_RESISTANCE
+    amplifier: 0
+    price: 90
+    add-scores: 12
+  STRENGTH_2:
+    type: STRENGTH
+    amplifier: 1
+    price: 100
+    add-scores: 20
+  SPEED_2:
+    type: SPEED
+    amplifier: 1
+    price: 100
+    add-scores: 20
+  REGEN_2:
+    type: REGEN
+    amplifier: 1
+    price: 175
+    add-scores: 30
+  INVISIBILITY:
+    type: INVISIBILITY
+    amplifier: 0
+    price: 200
+    add-scores: 25
+  SLOW_FALLING:
+    type: SLOW_FALLING
+    amplifier: 0
+    price: 216
+    add-scores: 30
+  JUMP_2:
+    type: JUMP
+    amplifier: 1
+    price: 7500
+    add-scores: 150
